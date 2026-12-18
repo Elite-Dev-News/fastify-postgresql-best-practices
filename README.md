@@ -2,7 +2,7 @@
 
 The full code from the Elite Dev News video **Fastify PostgreSQL Best Practices**.
 
-Video: coming soon
+Video: https://youtu.be/XgqQ0ekisp8
 
 Part 7 of the **Best Practices & Integrations** series. It continues the bookstore API from the beginner
 Fastify 5 tutorial (https://youtu.be/ZPex3Hixyk4) and moves it from SQLite to PostgreSQL the way a senior
