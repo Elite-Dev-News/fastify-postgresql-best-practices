@@ -1,0 +1,33 @@
+{
+  "name": "fastify-postgresql-best-practices",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "migrate": "node-pg-migrate up -m migrations --advisory-lock-mode wait",
+    "migrate:down": "node-pg-migrate down -m migrations",
+    "seed": "node scripts/seed.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@fastify/type-provider-typebox": "6.3.1",
+    "close-with-grace": "2.5.0",
+    "env-schema": "8.0.2",
+    "fastify": "5.12.10",
+    "fastify-plugin": "6.0.1",
+    "node-pg-migrate": "9.0.1",
+    "pg": "8.23.1",
+    "typebox": "1.4.10"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "12.2.3",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "typescript": "7.1.2"
+  }
+}
